@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+tableau/hyper/
+tableau/hyper_copy/
+tableau/kaimo_transactions.csv
+tableau/kaimo_customers.csv
+*.log
